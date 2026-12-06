@@ -1,0 +1,17 @@
+{
+  "id": "landui-hr",
+  "family": "Landui Hr",
+  "subsets": ["latin"],
+  "weights": [400],
+  "styles": ["normal"],
+  "defSubset": "latin",
+  "variable": false,
+  "lastModified": "2026-03-10",
+  "category": "handwriting",
+  "license": {
+    "type": "UNLICENSED",
+    "url": "",
+    "attribution": "Created with Calligraphr.com"
+  },
+  "type": "other"
+}

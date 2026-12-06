@@ -1,0 +1,9 @@
+/* landui-hr-latin-400-normal */
+@font-face {
+  font-family: 'Landui Hr';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/landui-hr-latin-400-normal.woff2) format('woff2'), url(./files/landui-hr-latin-400-normal.woff) format('woff');
+  unicode-range: U+0000-00FF;
+}
