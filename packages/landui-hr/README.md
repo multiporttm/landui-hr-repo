@@ -32,4 +32,4 @@ The source font is `LanduiHr-Regular` (Version 001.001), created with Calligraph
 
 ## License
 
-No license is set yet. Add one (for example, SIL OFL 1.1) before you publish this package or submit it to upstream Fontsource.
+Landui Hr is licensed under the [SIL Open Font License 1.1](LICENSE).

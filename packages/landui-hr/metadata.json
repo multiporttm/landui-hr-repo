@@ -1,17 +1,23 @@
 {
   "id": "landui-hr",
   "family": "Landui Hr",
-  "subsets": ["latin"],
-  "weights": [400],
-  "styles": ["normal"],
+  "subsets": [
+    "latin"
+  ],
+  "weights": [
+    400
+  ],
+  "styles": [
+    "normal"
+  ],
   "defSubset": "latin",
   "variable": false,
   "lastModified": "2026-03-10",
   "category": "handwriting",
   "license": {
-    "type": "UNLICENSED",
-    "url": "",
-    "attribution": "Created with Calligraphr.com"
+    "type": "OFL-1.1",
+    "url": "https://openfontlicense.org",
+    "attribution": "Copyright 2026 The Landui Hr Project Authors (https://github.com/multiporttm/landui-hr-repo)"
   },
   "type": "other"
 }

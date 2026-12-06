@@ -18,7 +18,7 @@
     "typeface",
     "handwriting"
   ],
-  "license": "UNLICENSED",
+  "license": "OFL-1.1",
   "files": [
     "*.css",
     "files/*.woff*",
