@@ -26,9 +26,30 @@ body {
 | --- | --- |
 | `files/landui-hr-latin-400-normal.woff2` | WOFF2 (generated from the OTF) |
 | `files/landui-hr-latin-400-normal.woff` | WOFF (generated from the OTF) |
-| `files/landui-hr-latin-400-normal.otf` | Original source font |
+| `files/landui-hr-latin-400-normal.otf` | Full font, Version 001.002 |
+| `source/LanduiHr-Calligraphr-001.001.otf` | Original Calligraphr export (Version 001.001) |
+| `tools/add_glyphs.py` | Script that builds the full font from the Calligraphr export |
 
-The source font is `LanduiHr-Regular` (Version 001.001), created with Calligraphr. It has 79 mapped characters in Basic Latin.
+## Character set
+
+The font covers all of printable ASCII (95 characters) plus curly quotes (‘ ’ “ ”).
+
+Version 001.001 is the Calligraphr export, with 79 characters. Version 001.002 adds the 23 symbols it was missing:
+
+```
+! " # $ ' * < > @ [ \ ] ^ _ ` { | } ~ ‘ ’ “ ”
+```
+
+They're drawn in the font's style, with round strokes as thick as the hand-drawn letters. The curly quotes are built from the font's own comma, `!` uses its period, `\` is its slash mirrored, and `$` is its S with a stroke through it.
+
+To rebuild the font after a new Calligraphr export, run these from `packages/landui-hr`:
+
+```sh
+pip install fonttools shapely brotli
+python3 tools/add_glyphs.py source/LanduiHr-Calligraphr-001.001.otf files/landui-hr-latin-400-normal.otf
+```
+
+Then regenerate the WOFF and WOFF2 files from the OTF.
 
 ## License
 
